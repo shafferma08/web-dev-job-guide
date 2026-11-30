@@ -23,7 +23,7 @@ LINE = HexColor("#d3e0d8"); YTINT = HexColor("#fff6cc"); DKGREEN = HexColor("#00
 PW, PH = letter
 M = 0.75 * inch
 W = PW - 2 * M
-CHECKED = "Last updated November 23, 2026"
+CHECKED = "Last updated November 30, 2026"
 TITLE = "Web Developer Job Search Guide"
 
 SECTIONS = [("start", "Start here"), ("career", "Free career help"), ("training", "Training"),
@@ -198,11 +198,11 @@ story += grid(["Career center", "Address", "Phone"], [
     ["St. Petersburg", "3420 8th Ave S, St. Petersburg, FL 33711", "(727) 524-4344"],
     ["Tarpon Springs", "682 E Klosterman Rd, Tarpon Springs, FL 34689 (closed 12 to 1)", "(727) 524-4344"],
     ["Tampa", "9215 N Florida Ave, Tampa, FL 33612", "(813) 930-7400"]], [1.75 * inch, W - 3.05 * inch, 1.3 * inch])
-story.append(Paragraph("Open Monday to Friday, 8 a.m. to 5 p.m. Closed November 26 and 27 for Thanksgiving. " + A(CS + "/career-centers/", "All career centers"), small))
+story.append(Paragraph("Open Monday to Friday, 8 a.m. to 5 p.m. " + A(CS + "/career-centers/", "All career centers"), small))
 story.append(Spacer(1, 10))
 story += card("Workshops on résumés, interviews and job search", ["Free", "In person and online"], "Sessions run most weeks at the centers. Register through the calendar.",
     linkline((CS + "/career-training-resources/employability-skills-training/", "Free workshops"), (CS + "/events/month/?tribe_eventcategory%5B0%5D=344", "Workshop calendar")))
-story += card("Hiring events and job fairs", ["Free"], "Employers come to the centers to interview on the spot. Coffee and Careers events are planned for December and January.",
+story += card("Hiring events and job fairs", ["Free"], "Employers come to the centers to interview on the spot. Check the calendar for the next dates.",
     linkline((CS + "/events/month/?tribe_eventcategory%5B0%5D=136", "Hiring events calendar"), (CS + "/job-boards/hot-jobs/", "Hot Jobs")))
 story += card("Professional Networking Group", ["Free"], "A regular group for job seekers to trade leads and practice introducing themselves.",
     linkline((CS + "/job-seekers/professional-networking-group/", "Professional Networking Group")))
@@ -234,13 +234,13 @@ story += card("Computer Coach Training Center", ["Paid courses", "Tampa and onli
 # MEETUPS
 story += section("meetups", "Meetups and community", "Go to learn, and tell people you are looking. Bring a link to your portfolio on your phone. All of these are free unless noted.")
 story.append(Paragraph("Coming up", h2))
-story += note("<b>Confirm before you go.</b> These dates were on the organizers' or calendars' pages between November 13 and 23, 2026. Times and rooms change.")
-story += event("TUE, NOV 24", "7 PM • Online", "Show and Tell of Projects by the Community", "A Google Developer Group Central Florida session where members demo what they have built. A good look at how other developers present their projects.", ("https://www.meetup.com/gdg-central-florida/events/314661188/", "Event page"))
-story += event("WED, NOV 25", "12 PM • Online", "Lunch Hour Meetup", "A one-hour online meetup from the Sarasota Web Development Meetup Group. Open to web developers at any level.", ("https://www.meetup.com/sarasota-web-development-meetup-group/events/317301283/", "Event page"))
-story += event("WED, DEC 2", "5 PM • Tampa", "End of Year Tech Meetup Extravaganza", "Hosted by Computer Coach at 802 E Whiting St, Tampa. Many local tech groups in one room. Attendees are asked to bring a gift or donation for Joshua's House.", (TSN, "Tech Success Network"))
-story += event("MON, DEC 7", "6 PM • St. Petersburg or online", "Commanding the Room", "A free SCORE workshop on explaining what you do so people remember you, and sounding confident without sounding rehearsed. At the Greenhouse, 440 2nd Ave N, or online.", (SCORE, "SCORE Pinellas County"))
-story += event("TUE, DEC 8", "10 AM • Online", "Networking Intentionally", "How to network on LinkedIn with a purpose.", (TSN, "Tech Success Network"))
-story += event("WED, DEC 9", "7 PM • Online", "Building 2D Web Games with Flutter and Flame", "A Google Developer Group Tampa Bay session with free registration. The event page gives December 9 from 7 to 8 PM, and the group page shows December 10, so check the event page.", ("https://gdg.community.dev/events/details/google-gdg-tampa-bay-presents-dive-into-game-development-building-2d-web-games-with-flutter-amp-flame/", "Event page"))
+story += note("<b>Confirm before you go.</b> These dates were on the organizers' or calendars' pages between November 27 and 30, 2026. Times and rooms change.")
+story += event("MON, DEC 7", "6 PM • St. Petersburg or online", "Commanding a Room", "A free SCORE workshop on explaining what you do so people remember you, and sounding confident without sounding rehearsed. At the Greenhouse, 440 2nd Ave N, or online. Registration is required.", ("https://gh.stpetegreenhouse.org/workshop.aspx?ekey=10460366", "Event page"))
+story += event("MON, DEC 7", "8 PM • Online", "Weekly General Meetup", "A one-hour online session from the Beginning Web Development group. Open discussion, troubleshooting and a chance to share a project. Beginners are welcome. Also listed for December 14, 21 and 28.", ("https://www.meetup.com/beginning-web-development/events/", "Beginning Web Development"))
+story += event("TUE, DEC 8", "10 AM • Online", "Networking Intentionally: What Matters and Why", "A Tech Success Network session on starting conversations on LinkedIn and building real connections.", ("https://www.meetup.com/techsuccessnetwork/events/317162749/", "Event page"))
+story += event("WED, DEC 9", "7 PM • Online", "Building 2D Web Games with Flutter and Flame", "A Google Developer Group Tampa Bay session from 7 to 8 PM with free registration. No game development experience is needed.", ("https://gdg.community.dev/events/details/google-gdg-tampa-bay-presents-dive-into-game-development-building-2d-web-games-with-flutter-amp-flame/", "Event page"))
+story += event("MON, DEC 14", "5 PM • Tampa", "6th Annual End of Year Tech Meetup Extravaganza", "Hosted by Computer Coach at 802 E Whiting St, Tampa, from 5 to 8 PM. Many local tech groups in one room. Attendees are asked to bring a gift or donation for Joshua's House. The date moved from December 2.", ("https://www.meetup.com/techsuccessnetwork/events/317076141/", "Event page"))
+story += event("WED, DEC 30", "12 PM • Online", "Lunch Hour Meetup", "A one-hour online meetup from the Sarasota Web Development Meetup Group. Open to web developers at any level.", ("https://www.meetup.com/sarasota-web-development-meetup-group/events/", "Sarasota Web Development Meetup Group"))
 story += card("Every week", ["Recurring"],
     B("<b>Wednesdays, 9 to 10 AM, St. Petersburg:</b> 1 Million Cups. Two local founders present and the room gives feedback. Free, with no registration. See " + '<a href="#freelance" color="#008142"><u>Freelancing</u></a>' + "."),
     B("<b>Mondays:</b> check the Global Nerdy list below for everything happening that week."))
@@ -282,7 +282,7 @@ story += grid(["Employer", "Good to know", "Job page"], [
     ["Pinellas County Schools", "Look under support and technology positions for web, help desk and school technology roles.", L("https://www.pcsb.org/jobs", "pcsb.org/jobs")],
     ["St. Petersburg College", "Staff roles in web, marketing, online learning and IT support across several campuses.", L("https://hr.spcollege.edu/work-at-spc/prospective-employees", "Work at SPC")],
     ["University of South Florida", "Hundreds of staff jobs in Tampa and St. Petersburg. Search “web” and “digital”.", L("https://www.usf.edu/work-at-usf/careers/", "USF careers")],
-    ["Hillsborough County Public Schools", "One of the largest districts in the country, with its own technology department.", L("https://www.hillsboroughschools.org/Domain/293", "HCPS jobs")]], [c1, c2, c3])
+    ["Hillsborough County Public Schools", "One of the largest districts in the country, with its own technology department.", L("https://www.hillsboroughschools.org/page/welcome-to-hcps-employment", "HCPS jobs")]], [c1, c2, c3])
 story.append(Paragraph("Tech, web and marketing companies", h2))
 story.append(Paragraph("Local companies that hire for web, content, SEO, support and testing. The roles named here were posted in November 2026 or earlier and will change, so use them as a guide to what each company hires for.", S("e2", textColor=MUTED, spaceAfter=8)))
 story += grid(["Company", "Good to know", "Job page"], [
@@ -339,10 +339,13 @@ story += card("SCORE Pinellas County", ["Free", "Mentoring"],
     "Volunteer mentors who have run businesses. Mentoring is free and confidential, and you can keep the same mentor as long as you like. Use the “Request a mentor” button on the chapter page. The chapter office is at 4707 140th Ave N, Clearwater, and its workshops are held with the Greenhouse.",
     linkline((SCORE, "SCORE Pinellas County")))
 story.append(Paragraph("SCORE workshops coming up", h2))
-story.append(Paragraph("All free, 90 minutes, at the Greenhouse. Register on the SCORE Pinellas County page.", S("f1", textColor=MUTED, spaceAfter=8)))
+story.append(Paragraph("All free, 90 minutes, led by SCORE mentors. Register on the " + A(GH + "/events/", "Greenhouse events page") + ".", S("f1", textColor=MUTED, spaceAfter=8)))
 story += grid(["Date", "Workshop", "How to attend"], [
-    ["Mon, Dec 7, 6 PM", "Commanding the Room", "In person or online"],
-    ["Tue, Dec 8, 6 PM", "Three AI tools worth having for a small business", "In person or online"]], [1.5 * inch, W - 3.1 * inch, 1.6 * inch])
+    ["Mon, Dec 7, 6 PM", "Commanding a Room", "In person or online"],
+    ["Tue, Dec 8, 6 PM", "Three AI tools worth having for a small business", "Online only"],
+    ["Thu, Dec 10, 6 PM", "What's a Good Idea for a Business? Ideation", "In person or online"],
+    ["Mon, Dec 14, 6 PM", "Access to Capital", "In person or online"],
+    ["Thu, Dec 17, 6 PM", "Mastering the Art of Business and Life Balance", "In person or online"]], [1.5 * inch, W - 3.1 * inch, 1.6 * inch])
 story += card("Florida Small Business Development Center at Pinellas County", ["Free consulting", "Clearwater and St. Petersburg"],
     "No-cost, confidential consulting and low-cost training, including “How to Start a Business” workshops. Offices at 13805 58th St N, Clearwater (by appointment, 727-453-7200) and at USF St. Petersburg.",
     linkline(("https://pced.org/start-ups", "Start-up help"), ("https://pced.org/consulting", "Request consulting")))
