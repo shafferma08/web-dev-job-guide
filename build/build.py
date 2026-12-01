@@ -23,7 +23,7 @@ LINE = HexColor("#d3e0d8"); YTINT = HexColor("#fff6cc"); DKGREEN = HexColor("#00
 PW, PH = letter
 M = 0.75 * inch
 W = PW - 2 * M
-CHECKED = "Last updated November 30, 2026"
+CHECKED = "Last updated December 1, 2026"
 TITLE = "Web Developer Job Search Guide"
 
 SECTIONS = [("start", "Start here"), ("career", "Free career help"), ("training", "Training"),
@@ -298,6 +298,13 @@ story += grid(["Company", "Good to know", "Job page"], [
     ["BayCare<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Clearwater</font>", "Hospital system with a large IT and digital team. Help desk and application support roles are the usual way in.", L("https://baycare.org/careers", "baycare.org/careers")],
     ["Bayshore Solutions<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Tampa</font>", "Web design and digital marketing agency. The list is often short, so check back.", L("https://www.bayshoresolutions.com/careers", "Careers")]], [c1, c2, c3])
 story += note("<b>Applying direct works best with a person attached.</b> After you apply, look for someone from that employer at a meetup or on LinkedIn and send a short, polite note with your portfolio link.")
+story.append(Paragraph("KnowBe4 paid internships", h2))
+story.append(Paragraph("Posted on KnowBe4's job board as of December 1, 2026. Each runs 12 weeks. Read the requirements first and apply only to the ones that fit you, with a résumé written for that role.", S("e3", textColor=MUTED, spaceAfter=8)))
+story += grid(["Internship", "Good to know", "Posting"], [
+    ["Multimedia Designer<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Summer, hybrid</font>", "May 24 to August 13, 2027. Clearwater office three days a week. Asks for a degree or certificate in digital media, design or a related field, a portfolio, and Adobe video and animation skills.", L("https://job-boards.greenhouse.io/knowbe4/jobs/8919260002", "Apply")],
+    ["Sales Development Representative<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Spring and summer, hybrid</font>", "Two postings: January 25 to April 16, 2027, and May 24 to August 13, 2027. Clearwater office four days a week. Calls and emails to book product demos. Asks for a college junior or senior.", L("https://job-boards.greenhouse.io/knowbe4/jobs/8870350002", "Spring") + " &nbsp;|&nbsp; " + L("https://job-boards.greenhouse.io/knowbe4/jobs/8919154002", "Summer")],
+    ["Security Awareness Content Specialist<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Summer, hybrid</font>", "May 24 to August 13, 2027. Clearwater office three days a week. Reviews training content and documentation. Asks for a bachelor's degree in progress.", L("https://job-boards.greenhouse.io/knowbe4/jobs/8928056002", "Apply")],
+    ["Compliance<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Summer, remote</font>", "May 24 to August 13, 2027. For second-year law students only.", L("https://job-boards.greenhouse.io/knowbe4/jobs/8926721002", "Apply")]], [c1, c2, c3])
 
 # JOBS
 story += section("jobs", "Job leads", "These are live searches, so the results change daily. Save each one and turn on email alerts.")
