@@ -23,7 +23,7 @@ LINE = HexColor("#d3e0d8"); YTINT = HexColor("#fff6cc"); DKGREEN = HexColor("#00
 PW, PH = letter
 M = 0.75 * inch
 W = PW - 2 * M
-CHECKED = "Last updated December 7, 2026"
+CHECKED = "Last updated December 14, 2026"
 TITLE = "Web Developer Job Search Guide"
 
 SECTIONS = [("start", "Start here"), ("career", "Free career help"), ("training", "Training"),
@@ -234,16 +234,15 @@ story += card("Computer Coach Training Center", ["Paid courses", "Tampa and onli
 # MEETUPS
 story += section("meetups", "Meetups and community", "Go to learn, and tell people you are looking. Bring a link to your portfolio on your phone. All of these are free unless noted.")
 story.append(Paragraph("Coming up", h2))
-story += note("<b>Confirm before you go.</b> These dates were on the organizers' or calendars' pages between November 27 and December 7, 2026. Times and rooms change.")
-story += event("MON, DEC 7", "6 PM • St. Petersburg or online", "Commanding a Room", "A free SCORE workshop on explaining what you do so people remember you, and sounding confident without sounding rehearsed. At the Greenhouse, 440 2nd Ave N, or online. Registration is required.", ("https://gh.stpetegreenhouse.org/workshop.aspx?ekey=10460366", "Event page"))
-story += event("MON, DEC 7", "8 PM • Online", "Weekly General Meetup", "A one-hour online session from the Beginning Web Development group. Open discussion, troubleshooting and a chance to share a project. Beginners are welcome. Also listed for December 14, 21 and 28.", ("https://www.meetup.com/beginning-web-development/events/", "Beginning Web Development"))
-story += event("TUE, DEC 8", "10 AM • Online", "Networking Intentionally: What Matters and Why", "A Tech Success Network session on starting conversations on LinkedIn and building real connections.", ("https://www.meetup.com/techsuccessnetwork/events/317162749/", "Event page"))
-story += event("WED, DEC 9", "7 PM • Online", "Building 2D Web Games with Flutter and Flame", "A Google Developer Group Tampa Bay session from 7 to 8 PM with free registration. No game development experience is needed.", ("https://gdg.community.dev/events/details/google-gdg-tampa-bay-presents-dive-into-game-development-building-2d-web-games-with-flutter-amp-flame/", "Event page"))
-story += event("MON, DEC 14", "5 PM • Tampa", "6th Annual End of Year Tech Meetup Extravaganza", "Hosted by Computer Coach at 802 E Whiting St, Tampa, from 5 to 8 PM. Many local tech groups in one room. Attendees are asked to bring a gift or donation for Joshua's House. The date moved from December 2.", ("https://www.meetup.com/techsuccessnetwork/events/317076141/", "Event page"))
-story += event("WED, DEC 30", "12 PM • Online", "Lunch Hour Meetup", "A one-hour online meetup from the Sarasota Web Development Meetup Group. Open to web developers at any level.", ("https://www.meetup.com/sarasota-web-development-meetup-group/events/", "Sarasota Web Development Meetup Group"))
+story += note("<b>Confirm before you go.</b> These dates were on the organizers' or calendars' pages between December 7 and December 14, 2026. Times and rooms change.")
+story += event("MON, DEC 14", "5 PM • Tampa", "6th Annual End of Year Tech Meetup Extravaganza", "Hosted by Computer Coach at 802 E Whiting St, Tampa, from 5 to 8 PM. Many local tech groups in one room. Attendees are asked to bring a gift or donation for Joshua's House.", ("https://www.meetup.com/techsuccessnetwork/events/317076141/", "Event page"))
+story += event("THU, DEC 17", "6 PM • St. Petersburg or online", "Mastering the Art of Business and Life Balance", "A free SCORE workshop from 6 to 7:30 PM on keeping work and the rest of your life in balance, useful if you freelance. At the Greenhouse, 440 2nd Ave N, or online. Registration is required.", ("https://gh.stpetegreenhouse.org/workshop.aspx?ekey=10460374", "Event page"))
+story += event("WED, DEC 30", "12 PM • Online", "Lunch Hour Meetup", "A one-hour online meetup from the Sarasota Web Development Meetup Group. Open to web developers at any level.", ("https://www.meetup.com/sarasota-web-development-meetup-group/events/ncjjssyjcqbnc/", "Event page"))
 story += event("TUE, JAN 5", "12 PM • Online", "Women in Tech & Entrepreneurship: New Member Orientation", "A monthly online orientation from Women in Tech & Entrepreneurship, a group with no dues. It covers the local chapters, mentorship and networking. Register through the event page.", ("https://tampa.dev/events/3fcada2e-d0c8-4a10-a936-64607ffc543d", "Event page"))
+story += event("TUE, JAN 12", "10 AM • Online", "Professionalism Rebooted", "A one-hour Tech Success Network webinar that refreshes the basics of business etiquette. Good preparation for interviews and a first office job.", ("https://www.meetup.com/techsuccessnetwork/events/317763987/", "Event page"))
+story += event("TUE, JAN 19", "10 AM • Online", "Resumes in the Age of AI", "A one-hour Tech Success Network session on writing a résumé that stands out when employers use AI to screen applicants.", ("https://www.meetup.com/techsuccessnetwork/events/317764216/", "Event page"))
 story += card("Every week", ["Recurring"],
-    B("<b>Wednesdays, 9 to 10 AM, St. Petersburg:</b> 1 Million Cups. Two local founders present and the room gives feedback. Free, with no registration. See " + '<a href="#freelance" color="#008142"><u>Freelancing</u></a>' + "."),
+    B("<b>Wednesdays, 9 to 10 AM, St. Petersburg:</b> 1 Million Cups. Two local founders present and the room gives feedback. Free, with no registration. The Greenhouse calendar lists December 16, then January 6. See " + '<a href="#freelance" color="#008142"><u>Freelancing</u></a>' + "."),
     B("<b>Mondays:</b> check the Global Nerdy list below for everything happening that week."))
 story.append(Paragraph("Groups to join", h2))
 story += card("Tampa Devs", ["Tampa Bay", "Job board"],
@@ -288,7 +287,7 @@ story.append(Paragraph("Tech, web and marketing companies", h2))
 story.append(Paragraph("Local companies that hire for web, content, SEO, support and testing. The roles named here were posted in November 2026 or earlier and will change, so use them as a guide to what each company hires for.", S("e2", textColor=MUTED, spaceAfter=8)))
 story += grid(["Company", "Good to know", "Job page"], [
     ["KnowBe4<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Clearwater</font>", "Security training software, headquartered downtown. Known for entry-level technical support, support intern and sales roles.", L("https://www.knowbe4.com/careers?filter=Clearwater%2C%20Florida", "Clearwater openings")],
-    ["PostcardMania<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Clearwater</font>", "Marketing company that has posted web services, SEO and web copywriting roles, some with training on the job. Holds hiring open houses. Requires a drug and nicotine screen.", L("https://www.postcardmania.com/jobs", "postcardmania.com/jobs")],
+    ["PostcardMania<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Clearwater</font>", "Marketing company that has posted web services, SEO and web copywriting roles, some with training on the job. Holds hiring open houses, and its job page lists the next one for January 6, 2027. Requires a drug and nicotine screen.", L("https://www.postcardmania.com/jobs", "postcardmania.com/jobs")],
     ["Geographic Solutions<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Palm Harbor</font>", "Builds the software behind Employ Florida. Runs its own apprenticeships, and hosts the Pinellas Tech Network meetup.", L("https://www.geographicsolutions.com/Careers/Current-Openings", "Openings") + " &nbsp;|&nbsp; " + L("https://www.geographicsolutions.com/Careers/Apprenticeships-GSI", "Apprenticeships")],
     ["WebstaurantStore (Clark Associates)<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Tampa and remote</font>", "Large online store with a Tampa office. Has posted IT support, remote content roles and a summer testing internship. Scan the list for “Tampa” and “Remote”.", L("https://www.webstaurantstore.com/careers/", "Careers")],
     ["The HOTH<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>St. Petersburg</font>", "SEO and digital marketing company downtown. Posts junior marketing, design and support roles, and accepts open applications.", L("https://www.thehoth.com/careers/", "thehoth.com/careers")],
@@ -300,7 +299,7 @@ story += grid(["Company", "Good to know", "Job page"], [
     ["Bayshore Solutions<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Tampa</font>", "Web design and digital marketing agency. The list is often short, so check back.", L("https://www.bayshoresolutions.com/careers", "Careers")]], [c1, c2, c3])
 story += note("<b>Applying direct works best with a person attached.</b> After you apply, look for someone from that employer at a meetup or on LinkedIn and send a short, polite note with your portfolio link.")
 story.append(Paragraph("KnowBe4 paid internships", h2))
-story.append(Paragraph("Posted on KnowBe4's job board as of December 7, 2026. Each runs 12 weeks. Read the requirements first and apply only if the role fits you, with a résumé written for it.", S("e3", textColor=MUTED, spaceAfter=8)))
+story.append(Paragraph("Posted on KnowBe4's job board as of December 14, 2026. Each runs 12 weeks. Read the requirements first and apply only if the role fits you, with a résumé written for it.", S("e3", textColor=MUTED, spaceAfter=8)))
 story += grid(["Internship", "Good to know", "Posting"], [
     ["Sales Development Representative<br/><font name='Roboto-Regular' size='8.4' color='#55645c'>Spring and summer, hybrid</font>", "Two postings: January 25 to April 16, 2027, and May 24 to August 13, 2027. Clearwater office four days a week. Calls and emails to book product demos. Asks for a college junior or senior.", L("https://job-boards.greenhouse.io/knowbe4/jobs/8870350002", "Spring") + " &nbsp;|&nbsp; " + L("https://job-boards.greenhouse.io/knowbe4/jobs/8919154002", "Summer")]], [c1, c2, c3])
 
@@ -346,9 +345,6 @@ story += card("SCORE Pinellas County", ["Free", "Mentoring"],
 story.append(Paragraph("SCORE workshops coming up", h2))
 story.append(Paragraph("All free, 90 minutes, led by SCORE mentors. Register on the " + A(GH + "/events/", "Greenhouse events page") + ".", S("f1", textColor=MUTED, spaceAfter=8)))
 story += grid(["Date", "Workshop", "How to attend"], [
-    ["Mon, Dec 7, 6 PM", "Commanding a Room", "In person or online"],
-    ["Tue, Dec 8, 6 PM", "Three AI tools worth having for a small business", "Online only"],
-    ["Thu, Dec 10, 6 PM", "What's a Good Idea for a Business? Ideation", "In person or online"],
     ["Mon, Dec 14, 6 PM", "Access to Capital", "In person or online"],
     ["Thu, Dec 17, 6 PM", "Mastering the Art of Business and Life Balance", "In person or online"]], [1.5 * inch, W - 3.1 * inch, 1.6 * inch])
 story += card("Florida Small Business Development Center at Pinellas County", ["Free consulting", "Clearwater and St. Petersburg"],
